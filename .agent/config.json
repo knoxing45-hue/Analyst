@@ -1,0 +1,19 @@
+{
+  "schema": "mergeforge.agent/v2",
+  "repository": "knoxing45-hue/Analyst",
+  "defaultBranch": "main",
+  "visibilityPolicy": "private",
+  "execution": {
+    "concurrency": 1,
+    "rateLimitReserveFloor": 15,
+    "conventionalCommits": true,
+    "allowForcePush": false
+  },
+  "structure": {
+    "rootDocs": [
+      "README.md"
+    ],
+    "agentDirectory": ".agent"
+  },
+  "standardizedAt": "2026-12-12T06:41:53.552Z"
+}
